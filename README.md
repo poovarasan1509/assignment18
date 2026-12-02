@@ -1,0 +1,2 @@
+# assignment18
+JS DOM ASSIGNMEMT TASK
